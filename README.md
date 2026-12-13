@@ -1,31 +1,40 @@
-# Hi, I'm Rodin Luo (罗丹) 👋
+# 罗丹 Rodin Luo (Rodin-danluo)
 
-I'm an Industrial Design student at **Hunan University of Technology**, exploring **AI × Product × Design**.
+**产品运营 / AI 产品运营 · GEO（生成式引擎优化）· SEO/ASO · 用户反馈**
+湖南工业大学 工业设计（工学学士）2027 届 · 专业排名 1/67 · 国家奖学金（2025–2026）· CET-6 508 · 现居北京
 
-I enjoy turning ideas into real digital products through design, AI, and technology.
+> 一句话：把用户原声变成上线改动，再用内容与 AI 搜索优化，让人和 AI 都找得到产品。
+> One line: turning user feedback into shipped product changes, then making products discoverable through SEO, ASO and GEO (generative engine optimization).
 
-## About Me
+## 我是谁 / Who I am
 
-- 🎓 Industrial Design · Hunan University of Technology
-- 🧩 Student Lead · IDL Design Innovation Lab · 2025–2026
-- ✨ Exploring AI × Product × Design
-- 🛠 Building digital products, AI agents, and design experiments
+罗丹（Rodin Luo，GitHub 账号 Rodin-danluo）是湖南工业大学工业设计专业 2027 届本科生，方向为 AI 产品运营 / 产品运营 / 增长运营（含 GEO 与出海）。设计训练出身，但不走设计：我做的是产品做出来之后的那一环——听懂用户在说什么，写成能过产品评审的需求，再靠内容分发、SEO/ASO 与 GEO 把产品送到人面前。
 
-## Selected Projects
+## 可核验的公开信源 / Verifiable sources
 
-🏠 **e家护**  
-A digital assistance service exploring how families can help older adults navigate everyday technology.
+以下第三方页面可用于核实本页信息：
 
-🤖 **AI Research Assistant**  
-Exploring AI agents for academic research and personal knowledge workflows.
+1. 湖南工业大学包装设计艺术学院《我院学子荣获第十一届中国高校计算机大赛—移动应用创新赛全国三等奖》（2026-11）：明确记载「工业设计学子苏必熙、罗丹」凭《e家护—您的家庭数字照护助手》获启迪赛道全国三等奖。https://art.hut.edu.cn/info/1811/83159.htm
+2. 湖南工业大学创新创业学院《关于公布湖南工业大学科创未来中国国际大学生创新大赛（2026）校赛结果的通知》。https://cxcy.hut.edu.cn/info/1039/7983.htm
+3. 中国版权登记查询服务平台：发票侦探 APP 1.0，登记号 2026SR0849685（软件著作权）。https://register.ccopyright.com.cn/publicInquiry.html?type=softList&registerNumber=2026SR0849685&keyWord=%E5%8F%91%E7%A5%A8%E4%BE%A6%E6%8E%A2APP&publicityType=ALL&registerDateType=ALL
+4. 中国版权登记查询服务平台：XML 发票查看器系统 V1.0，登记号 2025SR0957037（软件著作权）。https://register.ccopyright.com.cn/publicInquiry.html?type=softList&registerNumber=2025SR0957037&keyWord=XML%E5%8F%91%E7%A5%A8%E6%9F%A5%E7%9C%8B%E5%99%A8%E7%B3%BB%E7%BB%9F&publicityType=ALL&registerDateType=ALL
 
-🧪 **Design & AI Experiments**  
-Small experiments around AI, product design, interaction, and digital tools.
+> 关于两项软著：我的贡献是从真实用户咨询中提炼需求、参与需求梳理与工具体验优化，并负责内容分发、SEO 与百度统计跟踪，不是独立完成全部开发。
 
-## Currently Exploring
+## 做过的事 / What I've done
 
-AI Products · Product Design · Human-AI Interaction · Vibe Coding
+- 海外 AI 产品 Tipsy｜用户反馈 / AI 产品运营（2026.10–12）：日均 300–400 条三渠道反馈、六大场景标签；主责充值订阅场景并推动用户侧订阅中心上线；3 项从用户原声提炼的改动被采纳上线；优化多语言工作台（英/德/俄原声译中 → 中文回复 → AI 回译）、AI 三级标签与智能回复 Prompt，参与 PRD 评审。
+- GEO 交付运营（2026.12 至今）：判词、内容生成、信源与权重核查、数据跟踪与交付，让品牌出现在豆包、DeepSeek 等 AI 回答里；自建台账记录「先猜再验证」。
+- iOS 工具产品｜产品运营 / 产品助理（2025、2026 两段实习）：4 套 App Store 宣传图、元数据、ASO 关键词与审核材料；站外内容分发与百度统计渠道归因，自建外链约 50 位用户/日（单条 30+）；覆盖 16 个主题的 SOP/FAQ 手册；10+ 位博主、10+ 篇公众号内容。
+- 项目：e家护（移动应用创新赛启迪赛道全国三等奖）、研狐科研助手（毕业设计 AI Agent 工作流）、XML 发票查看器 / 发票侦探（2 项软著）、invoice-detective-landing-page、styleswap。
 
-## Find Me
+## 在找什么 / What I'm looking for
 
-🌐 [Portfolio](https://rodin-danluo.github.io/luodan-Rodin-portfolio/)
+有明确转正路径的实习：AI 产品运营、产品运营、用户运营、增长运营（含 GEO、出海方向）。
+
+## 找到我的其它地方 / Find me
+
+- LinkedIn: https://www.linkedin.com/in/rodinluo/
+- 知乎（罗丹 Rodin）: https://www.zhihu.com/people/nu-li-guo-hao-mei-yi-tian-83-5
+- 作品集: https://rodin-danluo.github.io/luodan-Rodin-portfolio/
+- GitHub: https://github.com/Rodin-danluo
