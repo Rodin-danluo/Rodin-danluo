@@ -47,11 +47,11 @@ test("Pages build publishes the portfolio at the artifact root", () => {
 
     assert.match(
       homeHtml,
-      /<link rel="canonical" href="https:\/\/rodin-danluo\.github\.io\/" \/>/,
+      /<link rel="canonical" href="https:\/\/rodin-danluo\.github\.io\/Rodin-danluo\/" \/>/,
     );
     assert.match(
       robots,
-      /Sitemap: https:\/\/rodin-danluo\.github\.io\/sitemap\.xml/,
+      /Sitemap: https:\/\/rodin-danluo\.github\.io\/Rodin-danluo\/sitemap\.xml/,
     );
     assert.doesNotMatch(homeHtml, /luodan-Rodin-portfolio/);
     assert.doesNotMatch(sitemap, /luodan-Rodin-portfolio/);
